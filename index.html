@@ -1,0 +1,635 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1a">
+
+<title>LARC Remodeling | LARCarlos Tech World</title>
+
+<meta name="description" content="Professional website and remodeling service showcase by LARCarlos Tech World.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d1a;
+  color: white;
+  line-height: 1.6;
+}
+
+header {
+  background: #101d38;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #183c65;
+}
+
+.logo {
+  color: #00aaff;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #00aaff;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(8,13,26,.96), rgba(8,13,26,.55)),
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600")
+    center/cover;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #00aaff;
+}
+
+.hero p {
+  font-size: 19px;
+  color: #d1d9e8;
+  margin-bottom: 30px;
+}
+
+.button {
+  display: inline-block;
+  background: #008fe0;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #006bb3;
+}
+
+.button-outline {
+  background: transparent;
+  border: 2px solid #00aaff;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-size: 36px;
+  color: #00aaff;
+}
+
+.section-title p {
+  color: #b7c4d8;
+  margin-top: 10px;
+}
+
+.about {
+  background: #101d38;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  align-items: center;
+  gap: 40px;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.about h2 {
+  color: #00aaff;
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.services {
+  background: #080d1a;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.service-card {
+  background: #101d38;
+  border: 1px solid #183c65;
+  padding: 30px 22px;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: #00aaff;
+}
+
+.service-card .icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #c1ccdc;
+}
+
+.projects {
+  background: #101d38;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #080d1a;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #183c65;
+}
+
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.project-card h3 {
+  padding: 15px 18px 5px;
+  color: #00aaff;
+}
+
+.project-card p {
+  padding: 0 18px 20px;
+  color: #c1ccdc;
+}
+
+.why {
+  text-align: center;
+  background: #080d1a;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.why-card {
+  background: #101d38;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.why-card h3 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+.contact {
+  background: #101d38;
+}
+
+.contact-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+.contact-container form {
+  display: grid;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea,
+.contact select {
+  width: 100%;
+  padding: 15px;
+  border-radius: 7px;
+  border: 1px solid #315071;
+  background: #080d1a;
+  color: white;
+  font-size: 16px;
+}
+
+.contact textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contact button {
+  font-size: 16px;
+}
+
+footer {
+  background: #050914;
+  text-align: center;
+  padding: 30px 15px;
+  color: #b7c4d8;
+}
+
+footer strong {
+  color: #00aaff;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 75px 6%;
+    min-height: 500px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">LARC REMODELING</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Build Your Vision.<br>
+    <span>Transform Your Home.</span></h1>
+
+    <p>
+      Welcome to LARC Remodeling, a professional
+      remodeling website demonstration by
+      LARCarlos Tech World.
+      Your vision. Your home. Your future.
+    </p>
+
+    <a href="#contact" class="button">
+      Request an Estimate
+    </a>
+
+    <a href="#services" class="button button-outline">
+      Explore Services
+    </a>
+  </div>
+</section>
+
+<section class="about" id="about">
+
+  <div>
+    <img
+      src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000"
+      alt="Modern remodeled home interior">
+  </div>
+
+  <div>
+    <h2>About Our Vision</h2>
+
+    <p>
+      LARC Remodeling is a sample business website
+      created by LARCarlos Tech World to showcase
+      professional website design and digital services.
+    </p>
+
+    <br>
+
+    <p>
+      We believe every business deserves a strong
+      online presence. Our goal is to help businesses
+      showcase their work, connect with customers,
+      and grow.
+    </p>
+
+    <br>
+
+    <p>
+      <strong>Learned Today — Build Tomorrow.</strong>
+    </p>
+  </div>
+
+</section>
+
+<section class="services" id="services">
+
+  <div class="section-title">
+    <h2>Our Services</h2>
+    <p>Explore the remodeling services featured in this demo.</p>
+  </div>
+
+  <div class="service-grid">
+
+    <div class="service-card">
+      <div class="icon">🏠</div>
+      <h3>Home Remodeling</h3>
+      <p>Transform your living space with a fresh new look.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🍽️</div>
+      <h3>Kitchen Remodeling</h3>
+      <p>Modern kitchen design and renovation ideas.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🛁</div>
+      <h3>Bathroom Remodeling</h3>
+      <p>Beautiful bathroom transformations and upgrades.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🪵</div>
+      <h3>Flooring</h3>
+      <p>Explore flooring styles and interior upgrades.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🎨</div>
+      <h3>Painting</h3>
+      <p>Fresh colors and finishes for your home.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🔨</div>
+      <h3>Construction</h3>
+      <p>Showcase construction and improvement projects.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="projects" id="projects">
+
+  <div class="section-title">
+    <h2>Our Project Showcase</h2>
+    <p>Example home design and remodeling inspiration.</p>
+  </div>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
+      alt="Modern home">
+      <h3>Modern Living Room</h3>
+      <p>Contemporary interior design inspiration.</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+      alt="Modern home exterior">
+      <h3>Beautiful Home Design</h3>
+      <p>Ideas for a modern and welcoming home.</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900"
+      alt="Modern house">
+      <h3>Home Transformation</h3>
+      <p>Exterior and architectural inspiration.</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900"
+      alt="Beautiful home interior">
+      <h3>Luxury Interior</h3>
+      <p>Modern home interior inspiration.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="why">
+
+  <div class="section-title">
+    <h2>Why Choose LARC?</h2>
+    <p>A professional digital experience built around your business.</p>
+  </div>
+
+  <div class="why-grid">
+
+    <div class="why-card">
+      <h3>Professional Design</h3>
+      <p>A clean and modern online presentation.</p>
+    </div>
+
+    <div class="why-card">
+      <h3>Mobile Friendly</h3>
+      <p>Designed to work on phones, tablets, and computers.</p>
+    </div>
+
+    <div class="why-card">
+      <h3>Customer Connection</h3>
+      <p>Make it easier for customers to contact your business.</p>
+    </div>
+
+    <div class="why-card">
+      <h3>Business Growth</h3>
+      <p>Build a stronger online presence for your brand.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+  <div class="section-title">
+    <h2>Contact Us</h2>
+    <p>Interested in learning more? Send us a message.</p>
+  </div>
+
+  <div class="contact-container">
+
+    <form id="contactForm">
+
+      <input type="text"
+      id="name"
+      placeholder="Your Full Name"
+      required>
+
+      <input type="email"
+      id="email"
+      placeholder="Your Email Address"
+      required>
+
+      <select id="service" required>
+        <option value="">Select a Service</option>
+        <option>Home Remodeling</option>
+        <option>Kitchen Remodeling</option>
+        <option>Bathroom Remodeling</option>
+        <option>Flooring</option>
+        <option>Painting</option>
+        <option>Construction</option>
+        <option>Website Design</option>
+        <option>Other</option>
+      </select>
+
+      <textarea
+      id="message"
+      placeholder="Tell us about your project..."
+      required></textarea>
+
+      <button type="submit" class="button">
+        Send Message
+      </button>
+
+    </form>
+
+    <p id="formStatus" style="margin-top:20px;color:#00aaff;"></p>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h2><strong>LARCarlos Tech World</strong></h2>
+
+  <p>
+    Building Digital Futures Through Technology.
+  </p>
+
+  <br>
+
+  <p>
+    Learned Today — Build Tomorrow.
+  </p>
+
+  <br>
+
+  <p>
+    &copy; <span id="year"></span>
+    LARCarlos Tech World. All Rights Reserved.
+  </p>
+
+  <p>
+    LARC-Remodeling-Demo | Website Design Showcase
+  </p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name =
+  document.getElementById("name").value;
+
+  const email =
+  document.getElementById("email").value;
+
+  const service =
+  document.getElementById("service").value;
+
+  const message =
+  document.getElementById("message").value;
+
+  const subject =
+  encodeURIComponent("Website Inquiry - " + service);
+
+  const body =
+  encodeURIComponent(
+    "Name: " + name +
+    "\nEmail: " + email +
+    "\nService: " + service +
+    "\nMessage: " + message
+  );
+
+  document.getElementById("formStatus").textContent =
+  "Opening your email application...";
+
+  window.location.href =
+  "mailto:?subject=" + subject + "&body=" + body;
+
+});
+
+</script>
+
+</body>
+</html>
